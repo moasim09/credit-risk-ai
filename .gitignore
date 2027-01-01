@@ -1,0 +1,36 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code configuration
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive information and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Temporary and backup files
+app/app_backup.py
+*.tmp
+*.bak
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset files (pending redistribution review)
+/data/

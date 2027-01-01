@@ -1,0 +1,9 @@
+Test,Status
+Application Interface,Passed
+Feature Engineering,Passed
+Low-Risk Customer,Passed
+Moderate-Risk Customer,Passed
+High-Risk Customer,Passed
+Prediction Consistency,Passed
+SHAP Additivity,Passed
+Boundary Conditions,Passed
