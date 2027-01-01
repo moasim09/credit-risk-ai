@@ -35,6 +35,22 @@ This project addresses these challenges by developing an explainable machine lea
 
 The project uses the Default of Credit Card Clients dataset from the UCI Machine Learning Repository. The dataset contains demographic, financial, and repayment information for credit card customers in Taiwan.
 
+### Dataset Attribution and License
+
+- **Dataset:** Default of Credit Card Clients
+- **Author:** I-Cheng Yeh
+- **Publication Year:** 2009
+- **Source:** UCI Machine Learning Repository
+- **DOI:** https://doi.org/10.24432/C55S3H
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+The original dataset has been preprocessed and extended
+through feature engineering for machine learning analysis,
+model evaluation, and explainable AI.
+
+The original dataset remains the intellectual work of its
+respective creator.
+
 ### 4.1 Dataset Overview
 
 | Attribute | Description |
@@ -566,7 +582,19 @@ The developers and contributors of the open-source Python libraries are also ack
 - LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/moasim09)
 - GitHub: [GitHub Profile](https://github.com/moasim09)
 
+## 17. License
 
+The original source code of this project is licensed under the
+MIT License.
+
+See the [LICENSE](LICENSE) file for the complete license terms.
+
+The Default of Credit Card Clients dataset is licensed separately
+under the Creative Commons Attribution 4.0 International
+(CC BY 4.0) License.
+
+Third-party libraries and resources remain subject to their
+respective licenses.
 
 
 
