@@ -34,3 +34,8 @@ desktop.ini
 
 # Dataset files (pending redistribution review)
 /data/
+
+# Customer-level explainability data
+outputs/explainability/selected_customers.csv
+outputs/explainability/shap_sample.csv
+outputs/explainability/shap_values.csv
